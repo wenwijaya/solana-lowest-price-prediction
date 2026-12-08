@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Write one predicted lowest SOL price for the next 24 hours to entry.txt.
 
+The competition's output contract: entry.txt is UTF-8 text of 1 to 180
+characters, not only whitespace, one short line: a single predicted lowest
+SOL price in USD for the next 24 hours, followed by a few words on why.
+
 Deterministic: no clock, no randomness, no network, no environment input
 beyond the output directory. The prediction is a fixed constant, chosen
 when the program was written from the market picture at that moment:
